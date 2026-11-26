@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.AdFreeMusic" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+    <color name="bg">#FF121212</color>
+    <color name="accent">#FFE53935</color>
+</resources>
